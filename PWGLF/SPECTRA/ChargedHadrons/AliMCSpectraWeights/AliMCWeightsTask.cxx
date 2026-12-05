@@ -201,7 +201,7 @@ AliMCWeightsTask::AddTaskAliMCWeightsTask(MCGeneratorType gen,  const char* coll
         case MCGeneratorType::PP_PYTHIA:
             stTrainOutputPath = //"/home/alidock/ExpertInput/"
                                 "alien:///alice/cern.ch/user/p/phuhn/"
-                                "FirstTrain_pp_Pythia8SO.root";
+                                "FirstTrain_pp_LHC17l3b_p_y05.root";
             collisionSystem = "pp";
             break;
         case MCGeneratorType::PP_PYTHIA_PERUGIA11:
