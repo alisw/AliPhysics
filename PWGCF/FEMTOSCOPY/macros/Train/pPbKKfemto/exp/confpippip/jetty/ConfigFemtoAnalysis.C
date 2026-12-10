@@ -136,7 +136,7 @@ AliFemtoManager* ConfigFemtoAnalysis() {
 	//The low limit of TOF using	
 	//pid_[ix]->SetPMinTOF45(0.405); //Since March6,2025
 
-	pid_[ix]->SetPt(0.14,1.5);
+	pid_[ix]->SetPt(0.15,4.0);
 	pid_[ix]->SetEta(-0.8,0.8);
 	pid_[ix]->SetMass(m_pi);
 	pid_[ix]->SetMostProbablePion();
